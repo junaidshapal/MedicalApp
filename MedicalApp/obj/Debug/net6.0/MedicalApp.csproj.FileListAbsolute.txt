@@ -1,0 +1,826 @@
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\appsettings.Development.json
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\appsettings.json
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.staticwebassets.runtime.json
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.exe
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.deps.json
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.runtimeconfig.json
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.pdb
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Humanizer.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MessagePack.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MessagePack.Annotations.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Build.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Build.Framework.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.Features.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.Razor.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.VisualBasic.Features.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.VisualBasic.Workspaces.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.DiaSymReader.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.NET.StringTools.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Debugger.Contracts.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\dotnet-aspnet-codegenerator-design.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Common.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Configuration.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.DependencyResolver.Core.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Frameworks.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.LibraryModel.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Packaging.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.ProjectModel.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Protocol.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Versioning.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Composition.AttributedModel.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Composition.Convention.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Composition.Hosting.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Composition.Runtime.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Composition.TypedParts.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Runtime.Caching.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.csproj.AssemblyReference.cache
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.AssemblyInfoInputs.cache
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.AssemblyInfo.cs
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.csproj.CoreCompileInputs.cache
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.MvcApplicationPartsAssemblyInfo.cache
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.RazorAssemblyInfo.cache
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.RazorAssemblyInfo.cs
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\staticwebassets.build.json
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\staticwebassets.development.json
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\scopedcss\bundle\MedicalApp.styles.css
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\scopedcss\projectbundle\MedicalApp.bundle.scp.css
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.csproj.CopyComplete
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.dll
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\refint\MedicalApp.dll
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.pdb
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.genruntimeconfig.cache
+D:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\ref\MedicalApp.dll
+D:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Reflection.MetadataLoadContext.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\appsettings.Development.json
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\appsettings.json
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.staticwebassets.runtime.json
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.exe
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.deps.json
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.runtimeconfig.json
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.pdb
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Humanizer.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MessagePack.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MessagePack.Annotations.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.AspNetCore.Razor.Language.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Build.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Build.Framework.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.Features.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.Razor.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.Scripting.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.VisualBasic.Features.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.VisualBasic.Workspaces.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.DiaSymReader.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.DotNet.Scaffolding.Shared.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.NET.StringTools.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Debugger.Contracts.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\dotnet-aspnet-codegenerator-design.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Newtonsoft.Json.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Common.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Configuration.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.DependencyResolver.Core.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Frameworks.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.LibraryModel.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Packaging.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.ProjectModel.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Protocol.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Versioning.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Composition.AttributedModel.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Composition.Convention.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Composition.Hosting.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Composition.Runtime.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Composition.TypedParts.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Drawing.Common.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Reflection.MetadataLoadContext.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Runtime.Caching.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Security.Permissions.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Windows.Extensions.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.csproj.AssemblyReference.cache
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.AssemblyInfoInputs.cache
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.AssemblyInfo.cs
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.csproj.CoreCompileInputs.cache
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.MvcApplicationPartsAssemblyInfo.cache
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.RazorAssemblyInfo.cache
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.RazorAssemblyInfo.cs
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\staticwebassets\msbuild.MedicalApp.Microsoft.AspNetCore.StaticWebAssets.props
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\staticwebassets\msbuild.build.MedicalApp.props
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.MedicalApp.props
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.MedicalApp.props
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\staticwebassets.pack.json
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\staticwebassets.build.json
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\staticwebassets.development.json
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\scopedcss\bundle\MedicalApp.styles.css
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\scopedcss\projectbundle\MedicalApp.bundle.scp.css
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.csproj.CopyComplete
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.dll
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\refint\MedicalApp.dll
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.pdb
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.genruntimeconfig.cache
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\ref\MedicalApp.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.AspNetCore.Identity.UI.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Extensions.FileProviders.Embedded.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Extensions.Identity.Core.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Extensions.Identity.Stores.dll
+E:\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+E:\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.MvcApplicationPartsAssemblyInfo.cs
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\appsettings.Development.json
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\appsettings.json
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.staticwebassets.runtime.json
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.exe
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.deps.json
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.runtimeconfig.json
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MedicalApp.pdb
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Humanizer.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MessagePack.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\MessagePack.Annotations.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.AspNetCore.Identity.UI.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.AspNetCore.Razor.Language.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Build.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Build.Framework.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.Features.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.Razor.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.Scripting.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.VisualBasic.Features.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.VisualBasic.Workspaces.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.DiaSymReader.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.DotNet.Scaffolding.Shared.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Extensions.FileProviders.Embedded.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Extensions.Identity.Core.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Extensions.Identity.Stores.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.NET.StringTools.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Debugger.Contracts.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\dotnet-aspnet-codegenerator-design.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\Newtonsoft.Json.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Common.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Configuration.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.DependencyResolver.Core.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Frameworks.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.LibraryModel.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Packaging.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.ProjectModel.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Protocol.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\NuGet.Versioning.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Composition.AttributedModel.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Composition.Convention.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Composition.Hosting.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Composition.Runtime.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Composition.TypedParts.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Drawing.Common.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Reflection.MetadataLoadContext.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Runtime.Caching.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Security.Permissions.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\System.Windows.Extensions.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.csproj.AssemblyReference.cache
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.AssemblyInfoInputs.cache
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.AssemblyInfo.cs
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.csproj.CoreCompileInputs.cache
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.MvcApplicationPartsAssemblyInfo.cs
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.MvcApplicationPartsAssemblyInfo.cache
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.RazorAssemblyInfo.cache
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.RazorAssemblyInfo.cs
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\staticwebassets\msbuild.MedicalApp.Microsoft.AspNetCore.StaticWebAssets.props
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\staticwebassets\msbuild.build.MedicalApp.props
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.MedicalApp.props
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.MedicalApp.props
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\staticwebassets.pack.json
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\staticwebassets.build.json
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\staticwebassets.development.json
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\scopedcss\bundle\MedicalApp.styles.css
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\scopedcss\projectbundle\MedicalApp.bundle.scp.css
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.csproj.CopyComplete
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\refint\MedicalApp.dll
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.pdb
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\MedicalApp.genruntimeconfig.cache
+E:\AB Projects Folder\Pro Projects\MedicalApp\MedicalApp\obj\Debug\net6.0\ref\MedicalApp.dll
